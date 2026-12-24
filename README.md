@@ -23,7 +23,7 @@
 ### 🔧 What I Do
 - Field Service Engineer at **Advantest**
 - Hardware debug and test
-- Server platform debug — BIOS/firmware, Linux tools (`bash`, `dmesg`, `lspci`, `i2c-tools`)
+- Python scripts, Power Automate, and Power BI
 
 </td>
 <td width="50%" valign="top">
