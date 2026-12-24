@@ -48,16 +48,6 @@ Split the airport ride with people on your own flight. Travelers verify with the
 
 </details>
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Bharath's GitHub stats](https://github-readme-stats.vercel.app/api?username=iambharath1506&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iambharath1506&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
 ---
 
 <div align="center">
