@@ -6,9 +6,6 @@
 
 📍 Fremont, California &nbsp;•&nbsp; 🔧 Advantest &nbsp;•&nbsp; 🎓 M.S. IT Management (AI/Data Analytics), UW–Milwaukee
 
-[![GitHub followers](https://img.shields.io/github/followers/iambharath1506?style=for-the-badge&logo=github&label=Follow&color=2f81f7)](https://github.com/iambharath1506?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=iambharath1506&style=for-the-badge&color=2f81f7)](https://github.com/iambharath1506)
-[![Landpool](https://img.shields.io/badge/Building-Landpool-2f81f7?style=for-the-badge&logo=github)](https://github.com/iambharath1506/landpool-app)
 
 </div>
 
@@ -88,6 +85,7 @@ Ask me about **hardware debug**, **Python**, **SQL**, or **Landpool** 🚀
 
 ⭐ Thanks for stopping by — star [Landpool](https://github.com/iambharath1506/landpool-app) if you like the idea!
 
+[![GitHub followers](https://img.shields.io/github/followers/iambharath1506?style=flat-square&logo=github&label=Follow&color=2f81f7)](https://github.com/iambharath1506?tab=followers) [![Profile views](https://komarev.com/ghpvc/?username=iambharath1506&style=flat-square&color=2f81f7)](https://github.com/iambharath1506) [![Landpool](https://img.shields.io/badge/Building-Landpool-2f81f7?style=flat-square&logo=github)](https://github.com/iambharath1506/landpool-app)
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,10&height=120&section=footer&animation=fadeIn" alt="footer" />
 
 </div>
